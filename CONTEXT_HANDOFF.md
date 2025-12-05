@@ -2,7 +2,7 @@
 
 ## WHAT WE BUILT
 Sanitized Gemini/Google pitch for live streaming wrapper
-- Removed all ModMind/EquiNex branding from public docs
+- Removed all Proprietary Core/Wrapper Framework branding from public docs
 - Added METRICS.md (revenue projections: $6,150/mo vs $1,430)
 - Added VIEWER_INTERFACE.md (VI/VX implementation spec)
 - Added PLUGINS.md (extensibility architecture)

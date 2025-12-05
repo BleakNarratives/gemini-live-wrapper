@@ -32,7 +32,7 @@
 ### Creator Economics
 
 **Monthly Revenue Projection (1K concurrent viewers):**
-cd ~/ModMind-Rapper2.0
+cd ~/Proprietary Core-Rapper2.0
 
 cat > METRICS.md << 'EOF'
 # 📊 PERFORMANCE METRICS & PROJECTIONS
